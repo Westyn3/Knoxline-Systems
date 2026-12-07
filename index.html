@@ -162,11 +162,11 @@
 </header>
 <main id="top">
 <!-- HERO -->
-<section class="hero grid-bg">
-  <div class="wrap hero-grid">
-    <div>
+<section class="hero sx-hero grid-bg" aria-labelledby="hero-title">
+  <div class="wrap sx-grid">
+    <div class="sx-copy">
       <p class="eyebrow rise">Knoxville, TN · Serving the Southeast</p>
-      <h1 class="rise">Business consulting for home-service companies, <span class="accent">built to plan.</span></h1>
+      <h1 id="hero-title" class="rise">Business consulting for home-service companies, <span class="accent">built to plan.</span></h1>
       <p class="lede rise">Knoxline Systems is a Knoxville business management consultancy. We design and build the systems behind home-service businesses — websites, Google Ads, automated reporting, payroll, and CRM integration. One-off project builds or ongoing retainers.</p>
       <div class="hero-ctas rise">
         <a class="btn solid" href="/contact.html">Book a call</a>
@@ -177,50 +177,22 @@
         <div><strong>TN · AL · GA · TX</strong>Active client states</div>
       </div>
     </div>
-
-    <figure class="schematic" aria-label="Diagram of a Knoxline client system: CRM data flows through an automated sync into a live dashboard, an owner report, and payroll">
-      <div class="plate"><b>SHT&nbsp;A-01</b><span>Client system · as built</span><span>Knoxline Systems</span></div>
-      <svg viewBox="0 0 520 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of a typical Knoxline client system: your CRM syncs nightly to a live dashboard, automated payroll, monthly PDF reports, and post-job review requests.">
-        <defs>
-          <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
-            <path d="M0,0 L8,4 L0,8 z" fill="#EE722F"/>
-          </marker>
-        </defs>
-        <!-- CRM node -->
-        <rect x="24" y="30" width="150" height="64" fill="none" stroke="#2C4C72" stroke-width="1.5" pathLength="1" class="draw"/>
-        <text x="99" y="56" text-anchor="middle" fill="#EAF1F8" font-family="IBM Plex Mono, monospace" font-size="12">YOUR CRM</text>
-        <text x="99" y="76" text-anchor="middle" fill="#9AB0C8" font-family="IBM Plex Mono, monospace" font-size="9">JOBNIMBUS · HOUSECALL PRO</text>
-        <!-- Sync node -->
-        <rect x="215" y="30" width="130" height="64" fill="none" stroke="#EE722F" stroke-width="1.5" pathLength="1" class="draw"/>
-        <text x="280" y="56" text-anchor="middle" fill="#EE722F" font-family="IBM Plex Mono, monospace" font-size="12">AUTO-SYNC</text>
-        <text x="280" y="76" text-anchor="middle" fill="#9AB0C8" font-family="IBM Plex Mono, monospace" font-size="9">RUNS NIGHTLY</text>
-        <!-- Dashboard node -->
-        <rect x="386" y="30" width="110" height="64" fill="none" stroke="#2C4C72" stroke-width="1.5" pathLength="1" class="draw"/>
-        <text x="441" y="56" text-anchor="middle" fill="#EAF1F8" font-family="IBM Plex Mono, monospace" font-size="12">LIVE</text>
-        <text x="441" y="72" text-anchor="middle" fill="#EAF1F8" font-family="IBM Plex Mono, monospace" font-size="12">DASHBOARD</text>
-        <!-- Outputs -->
-        <rect x="60" y="230" width="140" height="60" fill="none" stroke="#2C4C72" stroke-width="1.5" pathLength="1" class="draw d2"/>
-        <text x="130" y="255" text-anchor="middle" fill="#EAF1F8" font-family="IBM Plex Mono, monospace" font-size="12">PAYROLL</text>
-        <text x="130" y="273" text-anchor="middle" fill="#9AB0C8" font-family="IBM Plex Mono, monospace" font-size="9">CALCULATED, NOT TYPED</text>
-        <rect x="230" y="230" width="140" height="60" fill="none" stroke="#2C4C72" stroke-width="1.5" pathLength="1" class="draw d2"/>
-        <text x="300" y="255" text-anchor="middle" fill="#EAF1F8" font-family="IBM Plex Mono, monospace" font-size="12">PDF REPORT</text>
-        <text x="300" y="273" text-anchor="middle" fill="#9AB0C8" font-family="IBM Plex Mono, monospace" font-size="9">MONTHLY, OWNER-READY</text>
-        <rect x="400" y="230" width="96" height="60" fill="none" stroke="#2C4C72" stroke-width="1.5" pathLength="1" class="draw d2"/>
-        <text x="448" y="255" text-anchor="middle" fill="#EAF1F8" font-family="IBM Plex Mono, monospace" font-size="12">REVIEWS</text>
-        <text x="448" y="273" text-anchor="middle" fill="#9AB0C8" font-family="IBM Plex Mono, monospace" font-size="9">POST-CLOSE</text>
-        <!-- Flow lines -->
-        <line x1="174" y1="62" x2="209" y2="62" stroke="#EE722F" stroke-width="1.5" class="flow-line d3" marker-end="url(#arr)"/>
-        <line x1="345" y1="62" x2="380" y2="62" stroke="#EE722F" stroke-width="1.5" class="flow-line d3" marker-end="url(#arr)"/>
-        <path d="M280 94 L280 160 L130 160 L130 224" fill="none" stroke="#EE722F" stroke-width="1.5" class="flow-line d3" marker-end="url(#arr)"/>
-        <path d="M280 94 L280 224" fill="none" stroke="#EE722F" stroke-width="1.5" class="flow-line d3" marker-end="url(#arr)"/>
-        <path d="M280 94 L280 160 L448 160 L448 224" fill="none" stroke="#EE722F" stroke-width="1.5" class="flow-line d3" marker-end="url(#arr)"/>
-        <!-- Callout -->
-        <line x1="345" y1="45" x2="420" y2="16" stroke="#9AB0C8" stroke-width="1" stroke-dasharray="3 3"/>
-        <text x="424" y="14" fill="#9AB0C8" font-family="IBM Plex Mono, monospace" font-size="9">NO MANUAL ENTRY</text>
-        <!-- Bottom note -->
-        <text x="24" y="340" fill="#9AB0C8" font-family="IBM Plex Mono, monospace" font-size="9">TYPICAL KNOXLINE RETAINER SYSTEM — EVERY PIECE ABOVE IS RUNNING FOR A REAL CLIENT TODAY.</text>
-      </svg>
-    </figure>
+    <div class="sx-stage-wrap rise">
+      <div class="sx-stage" id="sx-stage" aria-label="Live examples of Knoxline client websites and dashboards" role="img">
+        <div class="sx-glow" aria-hidden="true"></div>
+        <div class="dash" aria-hidden="true"><div class="dash-bar"><i></i><i></i><i></i><span>Owner dashboard</span></div><div class="dash-screen"><img class="shot on" data-scene="0" src="/assets/showcase/grs-dashboard.webp" alt="" decoding="async"><img class="shot" data-scene="1" src="/assets/showcase/grs-chart.webp" alt="" decoding="async" loading="lazy"><img class="shot" data-scene="2" src="/assets/showcase/atp-ads.webp" alt="" decoding="async" loading="lazy"><img class="shot" data-scene="3" src="/assets/showcase/atp-ads.webp" alt="" decoding="async" loading="lazy"></div></div>
+        <div class="laptop" aria-hidden="true">
+          <div class="lid"><div class="cam"></div><div class="screen"><img class="scroll on" data-scene="0" src="/assets/showcase/allcon-desktop.webp" alt="" decoding="async"><img class="scroll" data-scene="1" src="/assets/showcase/karen-desktop.webp" alt="" decoding="async" loading="lazy"><img class="scroll" data-scene="2" src="/assets/showcase/britney-desktop.webp" alt="" decoding="async" loading="lazy"><img class="scroll" data-scene="3" src="/assets/showcase/legacy-desktop.webp" alt="" decoding="async" loading="lazy"></div></div>
+          <div class="base"><div class="notch"></div></div>
+        </div>
+        <div class="phone" aria-hidden="true"><div class="island"></div><div class="screen"><img class="scroll on" data-scene="0" src="/assets/showcase/allcon-phone.webp" alt="" decoding="async"><img class="scroll" data-scene="1" src="/assets/showcase/karen-phone.webp" alt="" decoding="async" loading="lazy"><img class="scroll" data-scene="2" src="/assets/showcase/britney-phone.webp" alt="" decoding="async" loading="lazy"><img class="scroll" data-scene="3" src="/assets/showcase/legacy-phone.webp" alt="" decoding="async" loading="lazy"></div></div>
+        <div class="chips" aria-hidden="true"><div class="chip c1 on" data-scene="0"><b>247</b><span>Google reviews · ALLCON</span></div><div class="chip c2 on" data-scene="0"><b>~10</b><span>organic calls a month</span></div><div class="chip c3 on" data-scene="0"><b>6–8 hrs</b><span>payroll → minutes · GRS</span></div><div class="chip c1" data-scene="1"><b>★ 5.0</b><span>105+ Google reviews</span></div><div class="chip c2" data-scene="1"><b>30+ pages</b><span>hand-built, IDX search</span></div><div class="chip c3" data-scene="1"><b>2 locations</b><span>one live dashboard · GRS</span></div><div class="chip c1" data-scene="2"><b>100/100</b><span>Google SEO audit</span></div><div class="chip c2" data-scene="2"><b>13</b><span>community pages</span></div><div class="chip c3" data-scene="2"><b>40</b><span>ghost conversions caught · ATP</span></div><div class="chip c1" data-scene="3"><b>190</b><span>five-star reviews, one team</span></div><div class="chip c2" data-scene="3"><b>20</b><span>community pages</span></div></div>
+      </div>
+      <div class="sx-caption">
+        <div class="caps"><p class="cap on" data-scene="0"><b>ALLCON Septic &amp; Grading</b> · North Georgia</p><p class="cap" data-scene="1"><b>Karen Hilliard, Realtor</b> · Lake Lanier &amp; North GA mountains</p><p class="cap" data-scene="2"><b>Britney Javens, Realtor</b> · North Atlanta</p><p class="cap" data-scene="3"><b>The Legacy Team</b> · Buckhead to Blue Ridge</p></div>
+        <div class="dots"><button class="dot on" data-go="0" aria-label="Show ALLCON Septic &amp; Grading"><span></span></button><button class="dot" data-go="1" aria-label="Show Karen Hilliard, Realtor"><span></span></button><button class="dot" data-go="2" aria-label="Show Britney Javens, Realtor"><span></span></button><button class="dot" data-go="3" aria-label="Show The Legacy Team"><span></span></button></div>
+      </div>
+    </div>
   </div>
 </section>
 <!-- CLIENT STRIP -->

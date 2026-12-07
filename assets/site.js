@@ -34,3 +34,67 @@ document.addEventListener('submit', function(e){
     gtag('event', 'generate_lead', { form: 'contact', page_path: location.pathname });
   }
 });
+
+// Homepage showcase hero: rotating client scenes
+(function(){
+  var wrap=document.querySelector('.sx-stage-wrap'), stage=document.getElementById('sx-stage');
+  if(!wrap||!stage) return;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var DUR=7000, n=document.querySelectorAll('.sx-caption .dot').length, cur=0, timer=null;
+  wrap.style.setProperty('--dur',DUR+'ms');
+  function setSh(){
+    document.querySelectorAll('.sx-stage .screen').forEach(function(s){ s.style.setProperty('--sh', s.clientHeight+'px'); });
+  }
+  setSh(); window.addEventListener('resize', setSh);
+  function show(i){
+    cur=(i+n)%n;
+    document.querySelectorAll('.sx-stage [data-scene], .sx-caption [data-scene]').forEach(function(el){
+      var on=+el.getAttribute('data-scene')===cur;
+      if(el.classList.contains('scroll')){ el.classList.remove('on'); void el.offsetWidth; }
+      el.classList.toggle('on',on);
+    });
+    document.querySelectorAll('.sx-caption .dot').forEach(function(d,k){
+      d.classList.remove('on'); void d.offsetWidth;
+      d.classList.toggle('on',k===cur); d.classList.toggle('done',k<cur);
+    });
+    if(!reduce){ clearTimeout(timer); timer=setTimeout(function(){ show(cur+1); }, DUR); }
+  }
+  document.querySelectorAll('.sx-caption .dot').forEach(function(d){
+    d.addEventListener('click',function(){ show(+d.getAttribute('data-go')); });
+  });
+  // pause while the hero is off screen or the tab is hidden
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ es.forEach(function(e){
+      if(e.isIntersecting){ wrap.classList.remove('paused'); if(!reduce&&!timer) show(cur);} else { wrap.classList.add('paused'); clearTimeout(timer); timer=null; }
+    }); },{threshold:.15}).observe(wrap);
+  }
+  // pointer parallax (desktop only)
+  if(!reduce && window.matchMedia('(pointer: fine)').matches){
+    var hero=document.querySelector('.sx-hero'), raf=null, tx=0, ty=0;
+    hero.addEventListener('pointermove',function(e){
+      var r=stage.getBoundingClientRect();
+      tx=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/(r.width/2)));
+      ty=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/(r.height/2)));
+      if(!raf) raf=requestAnimationFrame(function(){ stage.style.setProperty('--px',tx.toFixed(3)); stage.style.setProperty('--py',ty.toFixed(3)); raf=null; });
+    });
+    hero.addEventListener('pointerleave',function(){ stage.style.setProperty('--px',0); stage.style.setProperty('--py',0); });
+  }
+  show(0);
+})();
+
+// Count numbers up when they scroll into view (stat bands and app mockups)
+(function(){
+  if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var els=document.querySelectorAll('.stat b, .mock-kpi b');
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting) return; io.unobserve(e.target);
+    var t=e.target.firstChild; if(!t||t.nodeType!==3) return;
+    var m=t.nodeValue.match(/^(\D*)([\d,]+)(.*)$/); if(!m) return;
+    var end=parseInt(m[2].replace(/,/g,''),10); if(!(end>=10)) return;
+    var t0=null, dur=1200, comma=m[2].indexOf(',')>-1;
+    function f(ts){ if(!t0) t0=ts; var p=Math.min(1,(ts-t0)/dur), v=Math.round(end*(1-Math.pow(1-p,3)));
+      t.nodeValue=m[1]+(comma?v.toLocaleString('en-US'):v)+m[3]; if(p<1) requestAnimationFrame(f); }
+    requestAnimationFrame(f);
+  });},{threshold:.4});
+  els.forEach(function(el){io.observe(el)});
+})();
