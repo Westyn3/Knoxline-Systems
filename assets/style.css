@@ -545,3 +545,5 @@ details.faq-item p{margin-top:.7rem;max-width:72ch}
   .js .section-head.reveal .eyebrow::before{transform:none;transition:none}
   .btn:hover,.steps li:hover,.mock:hover,.flow li:hover,.js .reveal.in.steps>li:hover,.js .reveal.in.flow>li:hover{transform:none}
 }
+/* phones: hide the device showcase until the hero video replaces it */
+@media(max-width:700px){.hero.sx-hero .sx-stage-wrap{display:none}}
