@@ -623,3 +623,6 @@ header{background:rgba(255,255,255,.94);border-bottom-color:#EFEBE4}
 .mock-pill.warn{background:#F3EADB;color:#7A5A2B}
 ::selection{background:#C9A86A;color:#0D0D0D}
 .contact .big-mail{text-transform:none!important;letter-spacing:0!important;font-size:clamp(1.4rem,3.2vw,2.3rem);overflow-wrap:anywhere}
+.logo{display:inline-flex;align-items:center}
+.logo .logo-mark{width:30px;height:30px;margin-right:.6rem;border-radius:2px}
+@media(max-width:420px){.logo{font-size:1.12rem}.logo .logo-mark{width:26px;height:26px;margin-right:.45rem}}
