@@ -117,3 +117,13 @@ document.addEventListener('submit', function(e){
     document.addEventListener('visibilitychange',function(){ document.hidden?v.pause():play(); });
   });
 })();
+
+// Command Center showcase tabs
+document.querySelectorAll('[data-cc]').forEach(function(cc){
+  cc.querySelectorAll('.cc-side button').forEach(function(b){
+    b.addEventListener('click',function(){
+      cc.querySelectorAll('.cc-side button').forEach(function(x){x.classList.toggle('on',x===b)});
+      cc.querySelectorAll('.cc-panel').forEach(function(p){p.classList.toggle('on',p.getAttribute('data-panel')===b.getAttribute('data-tab'))});
+    });
+  });
+});

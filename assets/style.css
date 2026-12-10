@@ -626,3 +626,76 @@ header{background:rgba(255,255,255,.94);border-bottom-color:#EFEBE4}
 .logo{display:inline-flex;align-items:center}
 .logo .logo-mark{width:30px;height:30px;margin-right:.6rem;border-radius:2px}
 @media(max-width:420px){.logo{font-size:1.12rem}.logo .logo-mark{width:26px;height:26px;margin-right:.45rem}}
+
+/* ===== Command Center app showcase (sample data) ===== */
+.cc{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:220px 1fr;background:#F4F6F9;color:#1B2B3C;border-radius:12px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.18);border:1px solid #DCE2EA;font-family:var(--body);text-transform:none;letter-spacing:0}
+.cc *{text-transform:none;letter-spacing:0}
+.cc-side{background:#1D2B3A;color:#C9D3DE;padding:1.1rem .7rem;font-size:.84rem}
+.cc-brand{padding:.2rem .6rem 1rem}
+.cc-brand b{display:block;color:#fff;font-size:1.02rem;font-family:var(--body);font-weight:700}
+.cc-brand span{font-size:.74rem;color:#9FB0C2}
+.cc-side .grp{font-size:.66rem;color:#7F91A5;margin:.9rem .6rem .3rem}
+.cc-side button,.cc-side .item{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;background:none;border:0;color:#C9D3DE;font:inherit;padding:.42rem .6rem;border-radius:6px;cursor:pointer}
+.cc-side .item{cursor:default}
+.cc-side button.on{background:#fff;color:#1D2B3A;font-weight:600}
+.cc-side button:not(.on):hover{background:rgba(255,255,255,.08)}
+.cc-side em{font-style:normal;background:#E7B94A;color:#1D2B3A;font-size:.66rem;font-weight:700;border-radius:999px;padding:.05rem .45rem}
+.cc-main{padding:1.4rem 1.5rem 1.6rem;min-width:0}
+.cc-panel{display:none}.cc-panel.on{display:block;animation:ccin .35s ease}
+@keyframes ccin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.cc h4{font-family:var(--body);font-size:1.45rem;font-weight:700;color:#14212E;margin:0}
+.cc .sub{color:#5C6D80;font-size:.85rem;margin:.2rem 0 1rem}
+.cc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap}
+.cc-btn{display:inline-block;border:1px solid #CBD4DE;background:#fff;color:#14212E;border-radius:6px;padding:.4rem .75rem;font-size:.78rem;font-weight:600;white-space:nowrap}
+.cc-btn.pri{background:#36557A;border-color:#36557A;color:#fff}
+.cc-card{background:#fff;border:1px solid #DCE2EA;border-radius:10px;padding:1rem 1.1rem;margin-bottom:.9rem}
+.cc-period{display:flex;gap:.6rem;flex-wrap:wrap;align-items:flex-end;font-size:.75rem;color:#5C6D80;margin-bottom:.9rem}
+.cc-period span{display:block;border:1px solid #CBD4DE;border-radius:6px;padding:.35rem .6rem;color:#14212E;background:#fff;margin-top:.2rem;font-size:.8rem}
+.cc-total{display:flex;flex-wrap:wrap;gap:1.2rem 2rem;align-items:flex-end}
+.cc-total .big small{display:block;font-size:.72rem;color:#5C6D80}
+.cc-total .big b{font-size:2rem;font-weight:800;color:#14212E;line-height:1.1}
+.cc-total .st b{display:block;font-size:1.15rem;color:#14212E}
+.cc-total .st span{font-size:.72rem;color:#5C6D80}
+.cc-total .ring b{display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;border:2px solid #E7B94A;border-radius:50%;font-size:.95rem}
+.cc-total .ring span{color:#36557A}
+.cc-warn{background:#FBF3DF;border-radius:8px;padding:.75rem .9rem;margin:1rem 0 .9rem;font-size:.8rem;color:#4A3B12}
+.cc-warn b{display:block;margin-bottom:.35rem;color:#5E4710}
+.cc-warn p{margin:.25rem 0}
+.cc-tag{display:inline-block;font-family:var(--mono);font-size:.6rem;background:#F1E3BE;color:#6B5216;border-radius:3px;padding:.05rem .3rem;margin-right:.35rem}
+.cc-act{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;font-size:.78rem;color:#5C6D80}
+.cc-act label{display:flex;gap:.4rem;align-items:center;color:#14212E}
+.cc-act .box{width:14px;height:14px;background:#36557A;border-radius:3px;display:inline-block}
+.cc-rows .r{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-top:1px solid #E7ECF1;font-size:.84rem}
+.cc-rows .r b{color:#14212E}.cc-rows .r span{color:#5C6D80}
+.cc-rows .r i{font-style:normal;font-weight:700;color:#14212E}
+.cc-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem 1.2rem}
+.cc-kpis b{display:block;font-size:1.15rem;color:#14212E}
+.cc-kpis b small{font-size:.72rem;color:#7F91A5;font-weight:500}
+.cc-kpis span{font-size:.72rem;color:#5C6D80}
+.cc-kpis .lead b{font-size:2rem;line-height:1}
+.cc-seg{display:flex;gap:.3rem;flex-wrap:wrap;margin-bottom:.8rem}
+.cc-seg span{font-size:.74rem;padding:.3rem .6rem;border-radius:6px;color:#36557A;font-weight:600}
+.cc-seg span.on{background:#36557A;color:#fff}
+.cc-tbl{overflow-x:auto}
+.cc table{width:100%;border-collapse:collapse;font-size:.8rem;min-width:620px}
+.cc th{text-align:right;font-weight:600;color:#3B4B5C;padding:.5rem .55rem;border-bottom:1px solid #DCE2EA;white-space:nowrap}
+.cc td{text-align:right;padding:.5rem .55rem;border-bottom:1px solid #EEF1F5;white-space:nowrap;color:#1B2B3C}
+.cc th:first-child,.cc td:first-child{text-align:left}
+.cc td small{color:#7F91A5}
+.cc-insp{display:grid;grid-template-columns:200px 1fr;gap:1rem;align-items:start}
+.cc-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.cc-photos i{aspect-ratio:4/3;border-radius:3px;background:linear-gradient(160deg,#B9C7D6 0%,#8FA3B8 55%,#6E8297 56%,#5E7086 100%);position:relative}
+.cc-photos i::after{content:"";position:absolute;left:28%;right:28%;bottom:22%;height:30%;background:#E9EDF2;clip-path:polygon(0 40%,50% 0,100% 40%,100% 100%,0 100%);opacity:.9}
+.cc-insp p{margin:.2rem 0;font-size:.82rem;color:#3B4B5C}
+.cc-insp h5{font-family:var(--body);font-size:1rem;font-weight:700;color:#14212E;margin:0}
+.cc-insp h5 small{color:#7F91A5;font-weight:500}
+.cc-insp .ride{margin:.5rem 0;color:#14212E}
+@media(max-width:820px){
+  .cc{grid-template-columns:1fr}
+  .cc-side{display:flex;gap:.3rem;overflow-x:auto;padding:.6rem}
+  .cc-side .cc-brand,.cc-side .grp,.cc-side .item{display:none}
+  .cc-side button{width:auto;white-space:nowrap}
+  .cc-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cc-insp{grid-template-columns:1fr}
+  .cc-main{padding:1rem}
+}

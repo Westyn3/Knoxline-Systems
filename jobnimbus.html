@@ -224,42 +224,86 @@
     <div class="section-head reveal" style="margin-bottom:1.6rem">
       <p class="eyebrow">See it</p>
       <h2>What a pay period looks like</h2>
-      <p class="lede" style="max-width:780px">This is the payroll screen in the Command Center we built for a two-location roofer, shown with sample numbers. JobNimbus syncs overnight, every rep's pay is calculated from what was actually collected, and the owner reviews and approves instead of building it.</p>
+      <p class="lede" style="max-width:780px">This is the Command Center we built for a two-location roofer, rebuilt with sample numbers. JobNimbus syncs overnight, every rep's pay is calculated from what was actually collected, and the owner reviews and approves instead of building it.</p>
     </div>
-    <div class="mock reveal" role="img" aria-label="Sample payroll screen: four sales reps with jobs paid, cash collected, commission, split adjustments, bonuses, weekly guarantee top-ups and total pay for one week, synced from JobNimbus">
-      <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><span>Command Center · Payroll · synced from JobNimbus</span></div>
-      <div class="mock-body" aria-hidden="true">
-        <div class="mock-top">
-          <div><h3>Payroll run · Week of Nov 22–28</h3><p>Last JobNimbus sync 6:00 AM · Sunday–Saturday pay week · both locations</p></div>
-          <div style="display:flex;gap:.5rem;align-items:center;flex-wrap:wrap"><span class="mock-pill">All jobs matched</span><span class="mock-pill warn">1 guarantee applied</span><span class="mock-btn">Approve payroll</span></div>
-        </div>
-        <div class="mock-kpis">
-          <div class="mock-kpi"><small>Jobs paid</small><b>13</b><em>payments collected this week</em></div>
-          <div class="mock-kpi"><small>Cash collected</small><b>$168,550</b><em>commission base</em></div>
-          <div class="mock-kpi"><small>Total payroll</small><b>$17,295</b><em>4 reps · 2 locations</em></div>
-          <div class="mock-kpi"><small>Owner time</small><b>Minutes</b><em>review, not rebuild</em></div>
-        </div>
-        <div class="mock-scroll">
-          <table>
-            <thead><tr><th>Rep</th><th>Location</th><th class="n">Jobs paid</th><th class="n">Collected</th><th class="n">Commission 10%</th><th class="n">Split adj.</th><th class="n">Bonus</th><th class="n">Guarantee</th><th class="n">Total pay</th></tr></thead>
-            <tbody>
-              <tr><td>Rep A</td><td>Location 1</td><td class="n">5</td><td class="n">$68,200</td><td class="n">$6,820</td><td class="n">−$710</td><td class="n">$250</td><td class="n">—</td><td class="n">$6,360</td></tr>
-              <tr class="sub"><td>&nbsp;&nbsp;↳ Job 1042</td><td>Insurance</td><td class="n"></td><td class="n">$22,400</td><td class="n">$2,240</td><td class="n">—</td><td class="n"></td><td class="n"></td><td class="n"></td></tr>
-              <tr class="sub"><td>&nbsp;&nbsp;↳ Job 1047</td><td>Retail · split 50/50 with Rep B</td><td class="n"></td><td class="n">$14,200</td><td class="n">$1,420</td><td class="n">−$710</td><td class="n"></td><td class="n"></td><td class="n"></td></tr>
-              <tr><td>Rep B</td><td>Location 2</td><td class="n">4</td><td class="n">$52,900</td><td class="n">$5,290</td><td class="n">+$710</td><td class="n">—</td><td class="n">—</td><td class="n">$6,000</td></tr>
-              <tr><td>Rep C</td><td>Location 1</td><td class="n">3</td><td class="n">$41,350</td><td class="n">$4,135</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">$4,135</td></tr>
-              <tr><td>Rep D <span class="hl">(new)</span></td><td>Location 2</td><td class="n">1</td><td class="n">$6,100</td><td class="n">$610</td><td class="n">—</td><td class="n">—</td><td class="n hl">+$190</td><td class="n">$800</td></tr>
-              <tr class="tot"><td>Total</td><td></td><td class="n">13</td><td class="n">$168,550</td><td class="n">$16,855</td><td class="n">$0</td><td class="n">$250</td><td class="n">$190</td><td class="n">$17,295</td></tr>
-            </tbody>
-          </table>
-        </div>
+    <div class="cc reveal" data-cc>
+      <aside class="cc-side" aria-label="Command Center sections">
+        <div class="cc-brand"><b>Command Center</b><span>Sample Roofing Co.</span></div>
+        <button class="on" data-tab="pay">Run payroll</button>
+        <span class="item">Invoices</span>
+        <button data-tab="insp">Inspections <em>6</em></button>
+        <span class="item">Commission holds</span>
+        <span class="item">Bonus trackers</span>
+        <p class="grp">Reports</p>
+        <span class="item">Overview</span>
+        <button data-tab="sales">Sales &amp; jobs</button>
+        <span class="item">Cash &amp; collections</span>
+        <span class="item">Leads &amp; lead cost</span>
+        <span class="item">Claims pipeline</span>
+        <span class="item">Rep scorecard</span>
+        <p class="grp">Setup</p>
+        <span class="item">People</span>
+        <span class="item">Pay rules</span>
+      </aside>
+      <div class="cc-main">
+        <section class="cc-panel on" data-panel="pay" aria-label="Run payroll">
+          <div class="cc-top"><div><h4>Run payroll</h4><p class="sub">Last synced with your CRM Dec 9, 5:31 AM.</p></div><span class="cc-btn">Sync with CRM now</span></div>
+          <div class="cc-card">
+            <div class="cc-period"><div>From<span>11/30/2026</span></div><div>Through<span>12/06/2026</span></div><span class="cc-btn" style="margin:0">Show this period</span></div>
+            <div class="cc-total">
+              <div class="big"><small>To pay 11/30 – 12/6</small><b>$10,482.50</b></div>
+              <div class="st"><b>11</b><span>people</span></div>
+              <div class="st"><b>34</b><span>pay lines</span></div>
+              <div class="st ring"><b>6</b> <span>waiting on inspection</span></div>
+            </div>
+            <div class="cc-warn"><b>Check these 2 before marking paid</b>
+              <p><span class="cc-tag">PAID TWICE?</span><strong>Rep B: invoice 1797 commission $347.00.</strong> Already paid 10/29. Take one off if it's a repeat.</p>
+              <p><span class="cc-tag">PAID TWICE?</span><strong>FOD A: invoice 1797 override $173.50.</strong> Already paid 10/29. Take one off if it's a repeat.</p>
+            </div>
+            <div class="cc-act"><label><span class="box"></span>Also email everyone their invoice</label><span class="cc-btn pri">Mark as paid and get the payroll CSV</span><span>The CSV only comes from a run marked paid, so the same lines can never be paid twice.</span></div>
+          </div>
+          <div class="cc-card cc-rows"><p style="margin:0 0 .3rem;font-weight:700;color:#14212E">Who gets paid</p>
+            <div class="r"><span><b>Rep A</b> · Sales rep</span><span>6 lines <i>$4,120.00</i></span></div>
+            <div class="r"><span><b>Rep B</b> · Sales rep</span><span>5 lines <i>$2,786.00</i></span></div>
+            <div class="r"><span><b>FOD A</b> · Field Operating Director</span><span>9 lines <i>$1,145.50</i></span></div>
+            <div class="r"><span><b>Setter A</b> · Setter</span><span>4 lines <i>$300.00</i></span></div>
+            <div class="r"><span>+ 7 more people</span><span></span></div>
+          </div>
+        </section>
+        <section class="cc-panel" data-panel="insp" aria-label="Inspections">
+          <h4>Inspections</h4><p class="sub">Setter and FOD bonuses only pay once the house is inspected. A photo check runs on every sync; anything it isn't sure about waits here for review.</p>
+          <div class="cc-seg"><span>Needs your review</span><span>Not inspected</span><span class="on">Inspected</span></div>
+          <div class="cc-card cc-insp"><div class="cc-photos"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div><h5>Homeowner 1 <small>#1063</small></h5><p>Created 12/8. Setter: Setter B. FOD: FOD A.</p><p>Marked inspected by the office.</p><p class="ride">Riding on this: Setter B $75.00 setter, FOD A $50.00 FOD</p><span class="cc-btn">Not inspected</span> <span style="color:#36557A;font-size:.8rem;font-weight:600;margin-left:.6rem">Check photos again</span></div></div>
+          <div class="cc-card cc-insp"><div class="cc-photos"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div><h5>Homeowner 2 <small>#1062</small></h5><p>Created 12/8. Setter: Setter A. FOD: FOD B.</p><p>Photo check passed automatically.</p><p class="ride">Riding on this: Setter A $50.00 setter</p><span class="cc-btn">Not inspected</span> <span style="color:#36557A;font-size:.8rem;font-weight:600;margin-left:.6rem">Check photos again</span></div></div>
+        </section>
+        <section class="cc-panel" data-panel="sales" aria-label="Sales and jobs">
+          <div class="cc-top"><div><h4>Sales &amp; jobs</h4><p class="sub">Jobs by the day they moved to contracted.</p></div><div class="cc-seg"><span class="on">All</span><span>Insurance</span><span>Retail</span><span>Repairs</span></div></div>
+          <div class="cc-card"><div class="cc-kpis">
+            <div class="lead"><span>Contracts in 2026</span><b>142</b></div>
+            <div><b>$2,986,400</b><span>sold</span></div>
+            <div><b>$21,031</b><span>average job</span></div>
+            <div><b>$2,551,900</b><span>collected on these jobs</span></div>
+            <div><b>$434,500</b><span>still owed</span></div>
+            <div><b>96 <small>(68%)</small></b><span>paid in full</span></div>
+            <div><b>28 days</b><span>typical lead → contract</span></div>
+            <div><b>45 days</b><span>typical contract → paid in full</span></div>
+          </div></div>
+          <div class="cc-card cc-tbl"><table><thead><tr><th>Month</th><th>Contracts</th><th>Sold</th><th>Average job</th><th>Collected</th><th>Still owed</th><th>Paid in full</th><th>Days to PIF</th></tr></thead><tbody>
+            <tr><td>Jan 2026</td><td>12</td><td>$251,300</td><td>$20,942</td><td>$250,900</td><td>$400</td><td>11 <small>(92%)</small></td><td>27 days</td></tr>
+            <tr><td>Feb 2026</td><td>14</td><td>$301,560</td><td>$21,540</td><td>$288,200</td><td>$13,360</td><td>12 <small>(86%)</small></td><td>58 days</td></tr>
+            <tr><td>Mar 2026</td><td>18</td><td>$372,900</td><td>$20,717</td><td>$361,350</td><td>$11,550</td><td>15 <small>(83%)</small></td><td>61 days</td></tr>
+          </tbody></table></div>
+        </section>
       </div>
     </div>
-    <p class="mock-note">Sample data. Real client numbers stay private.</p>
+    <p class="mock-note">Rebuilt from the Command Center running at Greater Roofing Solutions. Names, photos and numbers are samples; real client data stays private. Click the sections on the left.</p>
+
 
     <div class="section-head reveal" style="margin:3rem 0 1.2rem">
       <h2 style="font-size:clamp(1.5rem,3vw,2rem)">How the math works</h2>
-      <p style="color:var(--slate);max-width:780px">Every rule your office applies by hand becomes a written rule the system applies the same way every week. Here are the three that usually take the longest, using the sample week above.</p>
+      <p style="color:var(--slate);max-width:780px">Every rule your office applies by hand becomes a written rule the system applies the same way every week. Here are the three that usually take the longest, with sample numbers.</p>
     </div>
     <div class="prose-block reveal">
       <p><strong style="color:var(--paper)">Commission on collected money, not contract value.</strong> A job only pays out when the payment lands in JobNimbus. If a homeowner pays in two installments, the rep is paid on each one as it comes in.</p>

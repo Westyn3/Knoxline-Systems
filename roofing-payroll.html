@@ -240,38 +240,83 @@
   <div class="wrap">
     <div class="section-head reveal" style="margin-bottom:1.6rem">
       <p class="eyebrow">See it</p>
-      <h2>A pay run in the Command Center</h2>
-      <p class="lede" style="max-width:780px">Shown with sample numbers. Your CRM syncs automatically, every role is paid by its own rule, and the owner approves instead of building.</p>
+      <h2>Inside a real Command Center</h2>
+      <p class="lede" style="max-width:780px">This is the Command Center we built for a two-location roofer, rebuilt with sample data. It catches double payments before they go out, holds setter and FOD bonuses until the house is inspected, and hands the owner a clean payroll file.</p>
     </div>
-    <div class="mock reveal" role="img" aria-label="Sample Command Center payroll run: two setters, two sales reps and a Field Operating Director, each paid by a different rule, with a total and an approve button">
-      <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><span>Command Center · Payroll · synced from your CRM</span></div>
-      <div class="mock-body" aria-hidden="true">
-        <div class="mock-top">
-          <div><h3>Payroll run · Week of Nov 22–28</h3><p>Last CRM sync 6:00 AM · 5 people · 3 roles</p></div>
-          <div style="display:flex;gap:.5rem;align-items:center;flex-wrap:wrap"><span class="mock-pill">All jobs matched</span><span class="mock-btn">Approve payroll</span></div>
-        </div>
-        <div class="mock-kpis">
-          <div class="mock-kpi"><small>Appointments run</small><b>10</b><em>4 sold</em></div>
-          <div class="mock-kpi"><small>Cash collected</small><b>$109,550</b><em>commission base</em></div>
-          <div class="mock-kpi"><small>Total payroll</small><b>$14,196</b><em>setters · reps · FOD</em></div>
-          <div class="mock-kpi"><small>Export</small><b>CSV</b><em>to your payroll provider</em></div>
-        </div>
-        <div class="mock-scroll">
-          <table>
-            <thead><tr><th>Name</th><th>Role</th><th>Rule</th><th class="n">Basis</th><th class="n">Pay</th></tr></thead>
-            <tbody>
-              <tr><td>Setter A</td><td>Setter</td><td>$25 per appt run + $200 per sale</td><td class="n">6 run · 3 sold</td><td class="n">$750</td></tr>
-              <tr><td>Setter B</td><td>Setter</td><td>$25 per appt run + $200 per sale</td><td class="n">4 run · 1 sold</td><td class="n">$300</td></tr>
-              <tr><td>Rep A</td><td>Sales rep</td><td>10% of collected</td><td class="n">$68,200</td><td class="n">$6,820</td></tr>
-              <tr><td>Rep B</td><td>Sales rep</td><td>10% of collected</td><td class="n">$41,350</td><td class="n">$4,135</td></tr>
-              <tr><td>FOD</td><td>Field Operating Director</td><td>2% override on team collected</td><td class="n">$109,550</td><td class="n">$2,191</td></tr>
-              <tr class="tot"><td>Total</td><td></td><td></td><td class="n"></td><td class="n">$14,196</td></tr>
-            </tbody>
-          </table>
-        </div>
+    <div class="cc reveal" data-cc>
+      <aside class="cc-side" aria-label="Command Center sections">
+        <div class="cc-brand"><b>Command Center</b><span>Sample Roofing Co.</span></div>
+        <button class="on" data-tab="pay">Run payroll</button>
+        <span class="item">Invoices</span>
+        <button data-tab="insp">Inspections <em>6</em></button>
+        <span class="item">Commission holds</span>
+        <span class="item">Bonus trackers</span>
+        <p class="grp">Reports</p>
+        <span class="item">Overview</span>
+        <button data-tab="sales">Sales &amp; jobs</button>
+        <span class="item">Cash &amp; collections</span>
+        <span class="item">Leads &amp; lead cost</span>
+        <span class="item">Claims pipeline</span>
+        <span class="item">Rep scorecard</span>
+        <p class="grp">Setup</p>
+        <span class="item">People</span>
+        <span class="item">Pay rules</span>
+      </aside>
+      <div class="cc-main">
+        <section class="cc-panel on" data-panel="pay" aria-label="Run payroll">
+          <div class="cc-top"><div><h4>Run payroll</h4><p class="sub">Last synced with your CRM Dec 9, 5:31 AM.</p></div><span class="cc-btn">Sync with CRM now</span></div>
+          <div class="cc-card">
+            <div class="cc-period"><div>From<span>11/30/2026</span></div><div>Through<span>12/06/2026</span></div><span class="cc-btn" style="margin:0">Show this period</span></div>
+            <div class="cc-total">
+              <div class="big"><small>To pay 11/30 – 12/6</small><b>$10,482.50</b></div>
+              <div class="st"><b>11</b><span>people</span></div>
+              <div class="st"><b>34</b><span>pay lines</span></div>
+              <div class="st ring"><b>6</b> <span>waiting on inspection</span></div>
+            </div>
+            <div class="cc-warn"><b>Check these 2 before marking paid</b>
+              <p><span class="cc-tag">PAID TWICE?</span><strong>Rep B: invoice 1797 commission $347.00.</strong> Already paid 10/29. Take one off if it's a repeat.</p>
+              <p><span class="cc-tag">PAID TWICE?</span><strong>FOD A: invoice 1797 override $173.50.</strong> Already paid 10/29. Take one off if it's a repeat.</p>
+            </div>
+            <div class="cc-act"><label><span class="box"></span>Also email everyone their invoice</label><span class="cc-btn pri">Mark as paid and get the payroll CSV</span><span>The CSV only comes from a run marked paid, so the same lines can never be paid twice.</span></div>
+          </div>
+          <div class="cc-card cc-rows"><p style="margin:0 0 .3rem;font-weight:700;color:#14212E">Who gets paid</p>
+            <div class="r"><span><b>Rep A</b> · Sales rep</span><span>6 lines <i>$4,120.00</i></span></div>
+            <div class="r"><span><b>Rep B</b> · Sales rep</span><span>5 lines <i>$2,786.00</i></span></div>
+            <div class="r"><span><b>FOD A</b> · Field Operating Director</span><span>9 lines <i>$1,145.50</i></span></div>
+            <div class="r"><span><b>Setter A</b> · Setter</span><span>4 lines <i>$300.00</i></span></div>
+            <div class="r"><span>+ 7 more people</span><span></span></div>
+          </div>
+        </section>
+        <section class="cc-panel" data-panel="insp" aria-label="Inspections">
+          <h4>Inspections</h4><p class="sub">Setter and FOD bonuses only pay once the house is inspected. A photo check runs on every sync; anything it isn't sure about waits here for review.</p>
+          <div class="cc-seg"><span>Needs your review</span><span>Not inspected</span><span class="on">Inspected</span></div>
+          <div class="cc-card cc-insp"><div class="cc-photos"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div><h5>Homeowner 1 <small>#1063</small></h5><p>Created 12/8. Setter: Setter B. FOD: FOD A.</p><p>Marked inspected by the office.</p><p class="ride">Riding on this: Setter B $75.00 setter, FOD A $50.00 FOD</p><span class="cc-btn">Not inspected</span> <span style="color:#36557A;font-size:.8rem;font-weight:600;margin-left:.6rem">Check photos again</span></div></div>
+          <div class="cc-card cc-insp"><div class="cc-photos"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div><h5>Homeowner 2 <small>#1062</small></h5><p>Created 12/8. Setter: Setter A. FOD: FOD B.</p><p>Photo check passed automatically.</p><p class="ride">Riding on this: Setter A $50.00 setter</p><span class="cc-btn">Not inspected</span> <span style="color:#36557A;font-size:.8rem;font-weight:600;margin-left:.6rem">Check photos again</span></div></div>
+        </section>
+        <section class="cc-panel" data-panel="sales" aria-label="Sales and jobs">
+          <div class="cc-top"><div><h4>Sales &amp; jobs</h4><p class="sub">Jobs by the day they moved to contracted.</p></div><div class="cc-seg"><span class="on">All</span><span>Insurance</span><span>Retail</span><span>Repairs</span></div></div>
+          <div class="cc-card"><div class="cc-kpis">
+            <div class="lead"><span>Contracts in 2026</span><b>142</b></div>
+            <div><b>$2,986,400</b><span>sold</span></div>
+            <div><b>$21,031</b><span>average job</span></div>
+            <div><b>$2,551,900</b><span>collected on these jobs</span></div>
+            <div><b>$434,500</b><span>still owed</span></div>
+            <div><b>96 <small>(68%)</small></b><span>paid in full</span></div>
+            <div><b>28 days</b><span>typical lead → contract</span></div>
+            <div><b>45 days</b><span>typical contract → paid in full</span></div>
+          </div></div>
+          <div class="cc-card cc-tbl"><table><thead><tr><th>Month</th><th>Contracts</th><th>Sold</th><th>Average job</th><th>Collected</th><th>Still owed</th><th>Paid in full</th><th>Days to PIF</th></tr></thead><tbody>
+            <tr><td>Jan 2026</td><td>12</td><td>$251,300</td><td>$20,942</td><td>$250,900</td><td>$400</td><td>11 <small>(92%)</small></td><td>27 days</td></tr>
+            <tr><td>Feb 2026</td><td>14</td><td>$301,560</td><td>$21,540</td><td>$288,200</td><td>$13,360</td><td>12 <small>(86%)</small></td><td>58 days</td></tr>
+            <tr><td>Mar 2026</td><td>18</td><td>$372,900</td><td>$20,717</td><td>$361,350</td><td>$11,550</td><td>15 <small>(83%)</small></td><td>61 days</td></tr>
+          </tbody></table></div>
+        </section>
       </div>
     </div>
-    <p class="mock-note">Sample data and sample pay rules. Real client numbers stay private.</p>
+    <p class="mock-note">Rebuilt from the Command Center running at Greater Roofing Solutions. Names, photos and numbers are samples; real client data stays private. Click the sections on the left.</p>
+
   </div>
 </section>
 
