@@ -1,0 +1,15 @@
+/* PREVIEW A: Light & Copper (navy kept as accent) */
+:root{--ink:#F7F5F1;--panel:#FFFFFF;--line:#D8D2C7;--line-faint:#E7E2D9;--paper:#15191F;--slate:#59616D;--orange:#B4703C;--orange-dim:#93592D}
+header{background:rgba(255,255,255,.92);border-bottom-color:#E7E2D9}
+.btn.solid{color:#fff}
+.btn:hover,.btn:focus-visible{color:#fff}
+.btn:hover{box-shadow:0 10px 24px rgba(180,112,60,.25)}
+.case:hover{background:#fff}
+.grid-bg{background-image:none}
+section:nth-of-type(even):not(.hero):not(.page-head){background:#FFFFFF}
+/* navy accent areas */
+.hero-video,.page-head.ph-video,.statband,footer{--ink:#10263F;--panel:#0B1D32;--line:#2C4C72;--line-faint:#1C3653;--paper:#EAF1F8;--slate:#A9BCD0;--orange:#D08A52;--orange-dim:#B4703C;color:var(--paper)}
+.statband,footer{background:#10263F}
+.hero-video .btn.solid,.page-head.ph-video .btn.solid{color:#10263F}
+.mock{box-shadow:0 24px 60px rgba(20,25,31,.18)}
+.flow li{background:#fff}
