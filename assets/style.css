@@ -547,3 +547,20 @@ details.faq-item p{margin-top:.7rem;max-width:72ch}
 }
 /* phones: hide the device showcase until the hero video replaces it */
 @media(max-width:700px){.hero.sx-hero .sx-stage-wrap{display:none}}
+
+/* ===== Video hero (homepage) ===== */
+.hero.hero-video{position:relative;overflow:hidden;min-height:min(86vh,780px);display:flex;align-items:center;padding:96px 0 80px;background:#0B1D32 url(/assets/video/poster-desktop.webp) center/cover no-repeat;border-bottom:1px solid var(--line-faint)}
+.hv-media{position:absolute;inset:0;z-index:0}
+.hv-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease}
+.hv-video.ready{opacity:1}
+.hv-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,29,50,.94) 0%,rgba(11,29,50,.86) 34%,rgba(11,29,50,.45) 62%,rgba(11,29,50,.12) 100%),linear-gradient(0deg,rgba(11,29,50,.55) 0%,rgba(11,29,50,0) 28%)}
+.hv-inner{position:relative;z-index:1;width:100%}
+.hv-copy{max-width:640px}
+.hv-copy h1 .accent{color:var(--orange)}
+.hv-copy .lede{margin:1.4rem 0 2rem;color:#D5DFEA}
+.hero-video .hero-meta{margin-top:2.2rem}
+@media(max-width:700px){
+  .hero.hero-video{min-height:auto;padding:84px 0 56px;background-image:url(/assets/video/poster-mobile.webp)}
+  .hv-shade{background:linear-gradient(180deg,rgba(11,29,50,.72) 0%,rgba(11,29,50,.8) 45%,rgba(11,29,50,.92) 100%)}
+}
+@media(prefers-reduced-motion:reduce){.hv-video{display:none}}
