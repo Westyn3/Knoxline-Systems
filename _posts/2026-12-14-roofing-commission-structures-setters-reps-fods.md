@@ -1,7 +1,7 @@
 ---
 title: "Roofing Commission Structures: How to Pay Setters, Reps and FODs Without the Spreadsheet Fights"
 seo_title: "Roofing Commission Structures: Setters, Reps and FODs"
-seo_description: "How roofing companies pay setters, sales reps and Field Operating Directors: per-appointment pay, commission on collected revenue, overrides, splits and guarantees."
+seo_description: "How roofing companies pay setters, sales reps and Field Operating Directors: appointment pay, commission on collected revenue, overrides, splits and guarantees."
 description: "Every roofing company pays its team differently. Here is a plain-English breakdown of the common pay structures for setters, sales reps and Field Operating Directors, the rules that cause the most payroll mistakes, and how to run it all without rebuilding payroll by hand."
 topic: "Roofing Payroll · Commissions · JobNimbus"
 date: 2026-12-14T06:00:00-05:00
