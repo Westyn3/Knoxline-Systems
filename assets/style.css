@@ -719,5 +719,3 @@ header{background:rgba(255,255,255,.94);border-bottom-color:#EFEBE4}
 .cc-risk em.hi{background:#F6D9CC;color:#7A3A22}
 .cc td .g,.cc td.g{color:#2F6B4F;font-weight:700}.cc td .r{color:#A2492E;font-weight:700}
 @media (max-width:760px){.cc-risk{flex-direction:column;gap:.3rem}.cc-risk span:last-child{text-align:left}}
-footer .footer-badge{flex-basis:100%;margin:0}
-footer .footer-badge img{display:block;width:180px;height:auto;border-radius:9px}
