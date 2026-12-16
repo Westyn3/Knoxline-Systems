@@ -5,11 +5,10 @@ on:
   push:
     branches: [main]
   schedule:
-    # GitHub Actions cron uses UTC, and GitHub often starts scheduled runs hours late.
-    # Build every day with no time-of-day gate: future-dated posts stay hidden
-    # (future: false) until a build runs after their date, then publish automatically.
-    - cron: '5 12 * * *'
-    - cron: '5 13 * * *'
+    # UTC. GitHub often starts scheduled runs many hours late (up to ~20h in Dec 2026),
+    # so build every 2 hours; whichever run lands first after a post's date and time
+    # publishes it. Each build only publishes what is due, so extra runs are harmless.
+    - cron: '17 */2 * * *'
   workflow_dispatch:
 
 permissions:
