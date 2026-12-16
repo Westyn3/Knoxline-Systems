@@ -699,3 +699,23 @@ header{background:rgba(255,255,255,.94);border-bottom-color:#EFEBE4}
   .cc-insp{grid-template-columns:1fr}
   .cc-main{padding:1rem}
 }
+
+/* LHN Command Center demo (wodify.html) */
+.cc-lhn .cc-side{background:#2E3640}
+.cc-lhn .cc-side button.on{background:#B07458;color:#fff}
+.cc-lhn .cc-side em{background:#B07458;color:#fff}
+.cc-lhn .cc-btn.pri,.cc-lhn .cc-seg span.on{background:#2E3640;border-color:#2E3640;color:#fff}
+.cc-h{margin:0 0 .6rem;font-weight:700;color:#14212E;font-size:.95rem}
+.cc-h small{font-weight:500;color:#5C6D80}
+.cc-fu{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;padding:.55rem 0;border-top:1px solid #EEF1F5}
+.cc-fu div{flex:1 1 160px}.cc-fu b{display:block;color:#8A4F37;font-size:.88rem}.cc-fu small{color:#5C6D80;font-size:.75rem}
+.cc-bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2rem .8rem;font-size:.8rem;color:#3B4B5C;margin:.55rem 0}
+.cc-bar i{grid-column:1/-1;height:7px;border-radius:4px;background:linear-gradient(90deg,#B07458 var(--w),#EFE9E4 var(--w))}
+.cc-bar b{color:#14212E}
+.cc-steps{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-bottom:.6rem}
+.cc-steps i{height:7px;border-radius:4px;background:#EFE9E4}.cc-steps i.on{background:#B07458}
+.cc-risk span:last-child{text-align:right;white-space:normal}
+.cc-risk em{font-style:normal;font-size:.7rem;font-weight:700;background:#F3E3DA;color:#8A4F37;border-radius:4px;padding:.12rem .4rem;margin-right:.4rem}
+.cc-risk em.hi{background:#F6D9CC;color:#7A3A22}
+.cc td .g,.cc td.g{color:#2F6B4F;font-weight:700}.cc td .r{color:#A2492E;font-weight:700}
+@media (max-width:760px){.cc-risk{flex-direction:column;gap:.3rem}.cc-risk span:last-child{text-align:left}}

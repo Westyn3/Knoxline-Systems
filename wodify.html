@@ -129,7 +129,9 @@
     <ul class="steps plain reveal">
       <li><h3>Automated onboarding</h3><p>A new sign-up in Wodify triggers the right emails and next steps automatically.</p></li>
       <li><h3>Coach payroll &amp; payouts</h3><p>Each client is matched to their coach, and the coach's pay is logged when the client pays, so pay runs are reviewed, not built.</p></li>
-      <li><h3>Business dashboard</h3><p>Members, revenue, sessions and trends in one live view.</p></li>
+      <li><h3>Business dashboard &amp; reports</h3><p>Clients, starts and cancellations against goal, by month, by coach, by geography and age, and where calls come from.</p></li>
+      <li><h3>Leads &amp; follow-ups</h3><p>Every lead in one list with their assessment score and last contact, one-click emails, and a 6am reminder on the day a follow-up is due.</p></li>
+      <li><h3>Needs-attention scoring</h3><p>Clients who stop logging, miss their targets or stall get a risk score every hour, so coaches step in before they quit.</p></li>
       <li><h3>Retention &amp; offboarding</h3><p>A study of every offboarded client, plus automated offboarding and win-back workflows.</p></li>
     </ul>
   </div>
@@ -139,56 +141,99 @@
     <div class="section-head reveal" style="margin-bottom:1.6rem">
       <p class="eyebrow">See it</p>
       <h2>Inside the LHN Command Center</h2>
-      <p class="lede" style="max-width:780px">Liv Hill Nutrition runs about 350 active coaching clients across a team of coaches. The Command Center is the one screen the owner checks for how the business is doing, which coaches need help keeping clients, and what every coach has earned. It's shown here with sample numbers.</p>
+      <p class="lede" style="max-width:780px">Liv Hill Nutrition runs about 350 active coaching clients across a team of coaches. The Command Center is the one place the owner runs the business from: follow-ups, every lead, every client's contract, who's drifting, coach pay and reports. It's rebuilt here with sample data.</p>
     </div>
-    <div class="mock reveal" role="img" aria-label="Sample Command Center screen: active clients, monthly starts and terminations against goal, clients in the week 4 to 8 retention window by coach, and a live log of coach pay recorded as clients pay">
-      <div class="mock-bar" aria-hidden="true"><i></i><i></i><i></i><span>LHN Command Center · built on Wodify data</span></div>
-      <div class="mock-body" aria-hidden="true">
-        <div class="mock-top">
-          <div><h3>LHN Command Center · November</h3><p>Client list synced hourly · monthly figures refreshed on the 1st</p></div>
-          <span class="mock-pill">Coach pay up to date</span>
-        </div>
-        <div class="mock-kpis">
-          <div class="mock-kpi"><small>Active clients</small><b>352</b><em>excludes clients who left in 30 days</em></div>
-          <div class="mock-kpi"><small>New starts</small><b>18 <span style="font-size:.8rem;color:#5B6F86">/ 20 goal</span></b><em>this month</em></div>
-          <div class="mock-kpi"><small>Terminations</small><b>9 <span style="font-size:.8rem;color:#5B6F86">/ 10 limit</span></b><em>this month</em></div>
-          <div class="mock-kpi"><small>Retention window</small><b>31</b><em>clients in weeks 4–8</em></div>
-        </div>
-        <div class="mock-cols">
-          <div>
-            <p class="mock-h">Retention risk by coach</p>
-            <div class="mock-scroll">
-              <table style="min-width:420px">
-                <thead><tr><th>Coach</th><th class="n">Active</th><th class="n">Weeks 4–8</th><th>6-month risk</th></tr></thead>
-                <tbody>
-                  <tr><td>Coach 1</td><td class="n">96</td><td class="n">9</td><td><span class="mock-pill">Low</span></td></tr>
-                  <tr><td>Coach 2</td><td class="n">82</td><td class="n">7</td><td><span class="mock-pill">Low</span></td></tr>
-                  <tr><td>Coach 3</td><td class="n">71</td><td class="n">6</td><td><span class="mock-pill warn">Watch</span></td></tr>
-                  <tr><td>Coach 4</td><td class="n">58</td><td class="n">5</td><td><span class="mock-pill">Low</span></td></tr>
-                  <tr><td>Coach 5 <span class="hl">(new)</span></td><td class="n">45</td><td class="n">4</td><td><span class="mock-pill warn">Watch</span></td></tr>
-                </tbody>
-              </table>
+    <div class="cc cc-lhn reveal" data-cc>
+      <aside class="cc-side" aria-label="Command Center sections">
+        <div class="cc-brand"><b>Command Center</b><span>Sample Coaching Co.</span></div>
+        <button class="on" data-tab="ov">Overview</button>
+        <button data-tab="leads">Leads</button>
+        <button data-tab="client">Clients</button>
+        <button data-tab="att">Needs attention <em>8</em></button>
+        <span class="item">Coaches</span>
+        <span class="item">Terminating</span>
+        <span class="item">Contracts</span>
+        <span class="item">Payroll</span>
+        <span class="item">Sent emails</span>
+        <button data-tab="rep">Reports</button>
+        <p class="grp">Setup</p>
+        <span class="item">Upload data</span>
+      </aside>
+      <div class="cc-main">
+        <section class="cc-panel on" data-panel="ov" aria-label="Overview">
+          <div class="cc-top"><div><h4>At a glance</h4><p class="sub">Year to date · client list synced hourly from the coach sheets.</p></div><span class="cc-btn">Upload new exports</span></div>
+          <div class="cc-card"><p class="cc-h">Follow-ups <small>· the owner gets an email at 6am on the day</small></p>
+            <div class="cc-fu"><div><b>Lead A</b><small>Thu · in 2 days</small></div><span class="cc-btn">Done</span><span class="cc-btn">+1 week</span><span class="cc-btn">+2 weeks</span></div>
+            <div class="cc-fu"><div><b>Past client B</b><small>Next Tue · in 7 days</small></div><span class="cc-btn">Done</span><span class="cc-btn">+1 week</span><span class="cc-btn">+2 weeks</span></div>
+          </div>
+          <div class="cc-card"><div class="cc-kpis">
+            <div class="lead"><span>Active clients</span><b>312</b></div>
+            <div><b>288 <small>/ 170</small></b><span>started / left this year</span></div>
+            <div><b>18 <small>/ 20 goal</small></b><span>new starts this month</span></div>
+            <div><b>31</b><span>clients in weeks 4–8</span></div>
+          </div></div>
+          <div class="cc-card"><p class="cc-h">How people became clients <small>· last 90 days</small></p>
+            <div class="cc-kpis" style="margin-bottom:1rem">
+              <div><b>410</b><span>took the assessment</span></div>
+              <div><b>54</b><span>booked a strategy call</span></div>
+              <div><b>44</b><span>showed up for their call</span></div>
+              <div><b>63</b><span>new clients started</span></div>
+            </div>
+            <div class="cc-bar"><span>Booked a call → showed up</span><i style="--w:81%"></i><b>81%</b></div>
+            <div class="cc-bar"><span>Booked a call → became a client</span><i style="--w:43%"></i><b>43%</b></div>
+            <div class="cc-bar"><span>Took the assessment → became a client</span><i style="--w:7%"></i><b>7%</b></div>
+          </div>
+        </section>
+        <section class="cc-panel" data-panel="leads" aria-label="Leads">
+          <h4>Leads</h4><p class="sub">Every lead in one list, with who's been contacted and when.</p>
+          <div class="cc-seg"><span>All 3,850</span><span class="on">Assessment taken 1,620</span><span>Call booked 150</span><span>Subscriber 1,310</span><span>Client 312</span><span>Past client 430</span></div>
+          <div class="cc-card cc-tbl"><table><thead><tr><th>Name</th><th>Assessment</th><th>Score</th><th>Weakest area</th><th>Last contacted</th><th></th></tr></thead><tbody>
+            <tr><td><b>Lead A</b></td><td>today</td><td>76<small>/120</small></td><td>Recovery</td><td>Not yet</td><td><span class="cc-btn">Email</span></td></tr>
+            <tr><td><b>Lead B</b></td><td>today</td><td>64<small>/120</small></td><td>Recovery</td><td>Not yet</td><td><span class="cc-btn">Email</span></td></tr>
+            <tr><td><b>Lead C</b></td><td>yesterday</td><td>51<small>/120</small></td><td>Habits</td><td>Not yet</td><td><span class="cc-btn">Email</span></td></tr>
+            <tr><td><b>Lead D</b></td><td>2 days ago</td><td>82<small>/120</small></td><td>Mindset</td><td>Text · Mon</td><td><span class="cc-btn">Email</span></td></tr>
+            <tr><td><b>Lead E</b></td><td>3 days ago</td><td>58<small>/120</small></td><td>Habits</td><td>Email · Sun</td><td><span class="cc-btn">Email</span></td></tr>
+          </tbody></table></div>
+        </section>
+        <section class="cc-panel" data-panel="client" aria-label="Client profile">
+          <h4>Client A</h4><p class="sub">In 6-month term · Coach 2</p>
+          <div class="cc-card"><p class="cc-h">Commitment</p><p style="font-size:1.4rem;font-weight:700;color:#14212E;margin:.2rem 0 .6rem">1 of 6 payments made</p>
+            <div class="cc-steps"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="cc-rows">
+              <div class="r"><span>Next payment</span><b>in 4 weeks</b></div>
+              <div class="r"><span>Goes month to month</span><b>after payment 6</b></div>
+              <div class="r"><span>Contract</span><b style="color:#2F6B4F">Signed</b></div>
+              <div class="r"><span>Lead source, in their words</span><b>"Saw your posts on Facebook"</b></div>
+              <div class="r"><span>Email list</span><b>Wellness Assessment · Newsletter</b></div>
             </div>
           </div>
-          <div>
-            <p class="mock-h">Coach pay log · live</p>
-            <div class="mock-scroll">
-              <table style="min-width:320px">
-                <thead><tr><th>Payment</th><th>Coach</th><th class="n">Coach pay</th></tr></thead>
-                <tbody>
-                  <tr><td>Client 2381 · 10:05</td><td>Coach 2</td><td class="n">logged</td></tr>
-                  <tr><td>Client 2376 · 9:41</td><td>Coach 1</td><td class="n">logged</td></tr>
-                  <tr><td>Client 2402 · 9:12</td><td>Coach 5</td><td class="n">logged</td></tr>
-                  <tr><td>Client 2299 · 8:30</td><td>Coach 3</td><td class="n">logged</td></tr>
-                  <tr><td>Client 2410 · new</td><td>Coach 4</td><td class="n"><span class="hl">assigned</span></td></tr>
-                </tbody>
-              </table>
-            </div>
+        </section>
+        <section class="cc-panel" data-panel="att" aria-label="Needs attention">
+          <h4>Needs attention</h4><p class="sub">Active clients showing early signs of drifting, highest risk first. Updates hourly from the coach sheets.</p>
+          <div class="cc-card cc-rows">
+            <div class="r cc-risk"><span><b>Client B</b> · Coach 1</span><span><em class="hi">Score 10</em> Nothing logged in 30 days · hitting calories 1/7 · first 8 weeks</span></div>
+            <div class="r cc-risk"><span><b>Client C</b> · Coach 3</span><span><em class="hi">Score 9</em> Nothing logged in 27 days · weight flat over 4 weeks</span></div>
+            <div class="r cc-risk"><span><b>Client D</b> · Coach 2</span><span><em class="hi">Score 9</em> Hitting protein 2/7 · 6 months ends in 3 weeks</span></div>
+            <div class="r cc-risk"><span><b>Client E</b> · Coach 4</span><span><em>Score 7</em> Logging dropped from 6 to 2 days a week</span></div>
+            <div class="r cc-risk"><span><b>Client F</b> · Coach 5</span><span><em>Score 6</em> Slow start · no change since starting</span></div>
           </div>
-        </div>
+        </section>
+        <section class="cc-panel" data-panel="rep" aria-label="Reports">
+          <div class="cc-top"><div><h4>Reports</h4><p class="sub">By year, by month, by coach, by geography and age, and where calls come from.</p></div></div>
+          <div class="cc-seg"><span>Monthly snapshot</span><span class="on">Clients vs. goal</span><span>Coaches</span><span>Geography &amp; age</span><span>Where calls come from</span></div>
+          <div class="cc-card cc-tbl"><table><thead><tr><th>Month</th><th>Started / goal</th><th>Left / limit</th><th>Net</th><th>Active</th></tr></thead><tbody>
+            <tr><td>Jan</td><td><span class="g">21</span> / 15</td><td><span class="r">11</span> / 6</td><td class="g">+10</td><td>190</td></tr>
+            <tr><td>Feb</td><td><span class="g">24</span> / 13</td><td><span class="r">12</span> / 6</td><td class="g">+12</td><td>202</td></tr>
+            <tr><td>Mar</td><td><span class="g">31</span> / 18</td><td><span class="r">12</span> / 11</td><td class="g">+19</td><td>221</td></tr>
+            <tr><td>Apr</td><td><span class="g">36</span> / 25</td><td><span class="g">8</span> / 6</td><td class="g">+28</td><td>249</td></tr>
+            <tr><td>May</td><td><span class="g">42</span> / 21</td><td><span class="g">10</span> / 6</td><td class="g">+32</td><td>281</td></tr>
+            <tr><td>Jun</td><td><span class="g">47</span> / 11</td><td><span class="r">15</span> / 10</td><td class="g">+32</td><td>313</td></tr>
+          </tbody></table></div>
+          <p class="sub" style="margin:0">Green beat the goal, red missed it.</p>
+        </section>
       </div>
     </div>
-    <p class="mock-note">Sample data. Real client and coach details stay private.</p>
+    <p class="mock-note">Rebuilt from the Command Center running at Liv Hill Nutrition. Names and numbers are samples; real client data stays private. Click the sections on the left.</p>
   </div>
 </section>
 <section class="grid-bg" style="padding:64px 0">
