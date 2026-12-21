@@ -219,7 +219,7 @@ When we started working with ALLCON Septic & Grading, a Georgia septic and gradi
 
 We built the foundation: a website structured around their real services and service area, a managed Google Business Profile, and a consistent customer review process.
 
-Today ALLCON has **247 Google reviews at 4.9 stars**. They get 5+ website inquiries per month and roughly 10 organic phone calls per month, without paid ads.
+Today ALLCON has **250+ Google reviews at 5.0 stars**. They get 5+ website inquiries per month and roughly 10 organic phone calls per month, without paid ads.
 
 Reviews weren't the only piece. The website and the profile did their jobs too. But the review count is what a homeowner sees first, and it's the clearest evidence that real customers have hired them and been happy.
 

@@ -144,7 +144,7 @@ We laid out a complete process in [A Google Review System That Runs Itself for H
 
 ### What this looked like for ALLCON
 
-When we started working with ALLCON Septic & Grading in Georgia, they had no website and virtually no Google presence. They now have 247 Google reviews at 4.9 stars, along with 5 or more website inquiries per month and roughly 10 organic phone calls per month, without paid ads. Reviews were one part of a larger system that included the website and a managed Google Business Profile.
+When we started working with ALLCON Septic & Grading in Georgia, they had no website and virtually no Google presence. They now have 250+ Google reviews at 5.0 stars, along with 5 or more website inquiries per month and roughly 10 organic phone calls per month, without paid ads. Reviews were one part of a larger system that included the website and a managed Google Business Profile.
 
 ## Service Area Strategy: Start Where You Show Up
 

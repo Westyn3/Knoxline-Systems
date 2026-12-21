@@ -208,7 +208,7 @@ Fall is a good time to make sure your review process is running smoothly before 
 
 We laid out the full system in [a Google review system that runs itself](/blog/google-review-system-for-home-service-businesses/).
 
-Reviews matter a lot in local SEO. Our client ALLCON Septic & Grading went from virtually no Google presence to 247 reviews at 4.9 stars, along with 5+ website inquiries and roughly 10 organic calls per month, without paid ads. The reviews built up over time because the process kept running.
+Reviews matter a lot in local SEO. Our client ALLCON Septic & Grading went from virtually no Google presence to 250+ reviews at 5.0 stars, along with 5+ website inquiries and roughly 10 organic calls per month, without paid ads. The reviews built up over time because the process kept running.
 
 ## November: Seasonal Updates and Holiday Hours
 

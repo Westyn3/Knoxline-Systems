@@ -114,9 +114,9 @@ ALLCON Septic & Grading, a Georgia septic and grading company, started with no w
 
 We built the foundation: a fast website structured around its services and service area, a managed Google Business Profile and a consistent review process.
 
-ALLCON grew to **247 Google reviews at 4.9 stars**, with **5+ website inquiries per month** and **roughly 10 organic phone calls per month**, without paid ads.
+ALLCON grew to **250+ Google reviews at 5.0 stars**, with **5+ website inquiries per month** and **roughly 10 organic phone calls per month**, without paid ads.
 
-Read the whole case study: [How We Took a Septic Company From No Google Presence to 247 Reviews](/blog/how-we-took-a-septic-company-from-no-google-presence-to-247-reviews-and-consistent-organic-leads/).
+Read the whole case study: [How We Took a Septic Company From No Google Presence to 250+ Reviews](/blog/how-we-took-a-septic-company-from-no-google-presence-to-247-reviews-and-consistent-organic-leads/).
 
 ### Our own site: rankings move before clicks
 

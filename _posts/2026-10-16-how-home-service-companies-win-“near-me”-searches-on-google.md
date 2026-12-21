@@ -595,7 +595,7 @@ We built the foundation around the same principles discussed here:
 
 Over time, the system compounded.
 
-ALLCON grew to **247 Google reviews with a 4.9-star rating** and began generating consistent organic inquiries and phone calls without relying on paid advertising for those leads.
+ALLCON grew to **250+ Google reviews with a 5.0-star rating** and began generating consistent organic inquiries and phone calls without relying on paid advertising for those leads.
 
 The business was already capable of doing excellent work.
 

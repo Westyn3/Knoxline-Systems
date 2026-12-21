@@ -174,7 +174,7 @@ When someone asks an AI tool for a "good" or "reliable" plumber, the tool may dr
 
 A steady flow of real reviews, with a reply to each one, helps in every case.
 
-Our client ALLCON Septic & Grading, a Georgia septic and grading company, went from no website and virtually no Google presence to 247 Google reviews at 4.9 stars. That took a consistent process over time, not a shortcut.
+Our client ALLCON Septic & Grading, a Georgia septic and grading company, went from no website and virtually no Google presence to 250+ Google reviews at 5.0 stars. That took a consistent process over time, not a shortcut.
 
 If you need a process, we laid one out in [a Google review system that runs itself](/blog/google-review-system-for-home-service-businesses/). And remember: buying reviews, offering incentives for reviews, or only asking happy customers all violate Google's policies.
 

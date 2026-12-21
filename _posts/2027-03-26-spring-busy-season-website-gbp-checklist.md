@@ -182,7 +182,7 @@ The best time to ask is right after the work is done and the customer is happy. 
 
 Just ask every customer, consistently.
 
-ALLCON Septic & Grading, a Georgia septic and grading company we work with, grew to 247 Google reviews at 4.9 stars with a consistent review process as part of its foundation.
+ALLCON Septic & Grading, a Georgia septic and grading company we work with, grew to 250+ Google reviews at 5.0 stars with a consistent review process as part of its foundation.
 
 ## Part 4: Call Tracking and Lead Tracking
 
