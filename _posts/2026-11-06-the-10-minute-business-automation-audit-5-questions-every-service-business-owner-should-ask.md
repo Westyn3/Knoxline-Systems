@@ -258,7 +258,7 @@ Eventually, a competitor isn't comparing its 12 reviews with your 20.
 
 It's comparing 12 with your 200.
 
-One of our septic and grading clients grew from virtually no digital presence to **247 Google reviews at a 4.9-star rating** while building a consistent local visibility and review process.
+One of our septic and grading clients grew from virtually no digital presence to **250+ Google reviews at a 5.0-star rating** while building a consistent local visibility and review process.
 
 That wasn't one campaign.
 

@@ -109,7 +109,7 @@ The website side takes longer. New pages need to be found, trusted and ranked, w
 
 For a real example, here is where our client [ALLCON Septic & Grading](/blog/how-we-took-a-septic-company-from-no-google-presence-to-247-reviews-and-consistent-organic-leads/) landed after we built their site and Google Business Profile from nothing and put a review system in place:
 
-- **247 Google reviews** at a 4.9-star rating,
+- **250+ Google reviews** at a 5.0-star rating,
 - **5+ website inquiries a month,**
 - **roughly 10 organic phone calls a month,**
 - **with no ad spend.**

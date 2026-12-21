@@ -19,7 +19,7 @@ The homeowner is not shopping around for months. **They have a problem, and they
 
 The question is whether that someone is you.
 
-Back in September, we shared how we took [ALLCON Septic & Grading from no Google presence to 247 reviews and consistent organic leads](/blog/how-we-took-a-septic-company-from-no-google-presence-to-247-reviews-and-consistent-organic-leads/). This post is the deeper follow-up: the complete local SEO playbook we use for septic companies, step by step.
+Back in September, we shared how we took [ALLCON Septic & Grading from no Google presence to 250+ reviews and consistent organic leads](/blog/how-we-took-a-septic-company-from-no-google-presence-to-247-reviews-and-consistent-organic-leads/). This post is the deeper follow-up: the complete local SEO playbook we use for septic companies, step by step.
 
 If you own a septic company anywhere in the Southeast, this is the system.
 
@@ -31,7 +31,7 @@ ALLCON Septic & Grading is a Georgia septic and grading company. When we started
 
 Today, ALLCON has:
 
-- **247 Google reviews** at a **4.9-star** rating,
+- **250+ Google reviews** at a **5.0-star** rating,
 - **5+ website inquiries per month,**
 - and **roughly 10 organic phone calls per month,**
 
@@ -173,7 +173,7 @@ Your name, phone, hours, services and service areas should be identical on your 
 
 This is the part of ALLCON's progress that is easiest to see from the outside.
 
-**247 reviews don't come from a one-time campaign.** They come from asking consistently, job after job.
+**250+ reviews don't come from a one-time campaign.** They come from asking consistently, job after job.
 
 Reviews help in two ways. They give homeowners something your own marketing can't: other people's experiences. And they are part of how a business builds prominence in local search over time.
 

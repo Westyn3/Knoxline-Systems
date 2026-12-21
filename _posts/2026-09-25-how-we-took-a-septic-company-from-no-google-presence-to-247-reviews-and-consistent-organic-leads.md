@@ -1,8 +1,8 @@
 ---
-title: How We Took a Septic Company From No Google Presence to 247 Reviews and Consistent Organic Leads
-seo_description: "How ALLCON Septic & Grading went from no Google presence to 247 reviews, 5+ web inquiries and about 10 organic calls a month, with no paid ads."
-seo_title: "Septic Company Local SEO: 0 to 247 Reviews & Organic Leads"
-description: ALLCON Septic & Grading went from no website and virtually no Google presence to 247 reviews at 4.9 stars, 5+ website inquiries per month, and roughly 10 organic calls per month—all without paid ads. Here's the local SEO system behind the growth.
+title: How We Took a Septic Company From No Google Presence to 250+ Reviews and Consistent Organic Leads
+seo_description: "How ALLCON Septic & Grading went from no Google presence to 250+ reviews, 5+ web inquiries and about 10 organic calls a month, with no paid ads."
+seo_title: "Septic Company Local SEO: 0 to 250+ Reviews & Organic Leads"
+description: ALLCON Septic & Grading went from no website and virtually no Google presence to 250+ reviews at 5.0 stars, 5+ website inquiries per month, and roughly 10 organic calls per month—all without paid ads. Here's the local SEO system behind the growth.
 topic: Local SEO · Google Business Profile · Septic Marketing
 date: 2026-09-25T09:00:00-04:00
 image: ''
@@ -24,7 +24,7 @@ There was virtually no Google search presence.
 
 And there wasn't a system consistently turning satisfied customers into online reviews.
 
-Today, ALLCON has **247 Google reviews with a 4.9-star rating**, generates **more than five website inquiries per month**, and receives roughly **10 additional organic phone calls per month from customers finding the company through Google**.
+Today, ALLCON has **250+ Google reviews with a 5.0-star rating**, generates **more than five website inquiries per month**, and receives roughly **10 additional organic phone calls per month from customers finding the company through Google**.
 
 And that growth has happened **without spending money on paid ads**.
 
@@ -178,11 +178,11 @@ This became one of the most important pieces of ALLCON's growth.
 
 Today, the company has:
 
-**247 Google reviews.**
+**250+ Google reviews.**
 
 And maintains a:
 
-**4.9-star rating.**
+**5.0-star rating.**
 
 That matters for more than one reason.
 
@@ -232,11 +232,11 @@ But consistent review generation compounds.
 
 Eventually, a competitor isn't trying to catch a business with 15 reviews.
 
-They're trying to catch one with 247.
+They're trying to catch one with 250+.
 
 And while they're trying, the established business keeps collecting more.
 
-## The Result: 247 Reviews at 4.9 Stars
+## The Result: 250+ Reviews at 5.0 Stars
 
 This didn't happen overnight.
 
@@ -258,7 +258,7 @@ The online presence becomes stronger.
 
 Over time, a company that was nearly invisible online begins showing up when customers are actively searching for the services it provides.
 
-ALLCON's 247 reviews aren't the result of a one-week marketing campaign.
+ALLCON's 250+ reviews aren't the result of a one-week marketing campaign.
 
 They're the result of building a system and consistently using it.
 
@@ -354,7 +354,7 @@ Together, they reinforce each other.
 
 A homeowner might discover ALLCON in Google Maps because of its local visibility.
 
-The **4.9-star rating and 247 reviews** establish credibility.
+The **5.0-star rating and 250+ reviews** establish credibility.
 
 Then the homeowner visits the website.
 
@@ -498,9 +498,9 @@ Then we kept doing the work.
 
 Today, the result is:
 
-**247 Google reviews.**
+**250+ Google reviews.**
 
-**4.9 stars.**
+**5.0 stars.**
 
 **5+ website inquiries per month.**
 
