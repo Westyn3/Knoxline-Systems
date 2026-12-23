@@ -516,6 +516,8 @@ If your septic, grading, or excavation company is still relying almost entirely 
 
 You may simply need to make the reputation you've already built visible online.
 
+Want the full step-by-step version of what we did? Read [Septic Company SEO: The Complete Local Playbook](/blog/septic-company-seo-guide/).
+
 Learn more about [website development and local SEO for septic companies](/septic.html), or [contact Knoxline Systems](/contact.html) to talk about what customers currently see when they search for your services.
 
 Your next customer is probably already searching.

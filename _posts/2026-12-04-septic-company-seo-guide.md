@@ -6,6 +6,7 @@ description: "A deeper follow-up to our ALLCON Septic & Grading case study. This
 topic: "Local SEO · Septic Companies · Google Business Profile"
 date: 2026-12-04T06:00:00-05:00
 slug: septic-company-seo-guide
+last_modified_at: 2026-12-23T12:00:00-05:00
 image: ''
 ---
 
@@ -66,6 +67,24 @@ Good septic SEO meets people where they are.
 Pumping, inspections, repairs, new installs and grading are completely different jobs, with different customers and different timelines. A real estate agent ordering an inspection and a homeowner with a backup are not looking for the same thing.
 
 That is why structure matters so much.
+
+## Septic SEO Keywords: What Homeowners Actually Search
+
+Before building pages, it helps to know how people really search for septic help. Homeowners rarely type "septic contractor." They type what is happening, what they need, or where they are.
+
+Most septic searches fall into five groups:
+
+**Emergency and problem searches.** Searches like "septic tank backing up," "sewage smell in yard," "toilets gurgling septic" or "septic alarm going off." These people need help now and usually call the first company that looks trustworthy.
+
+**Service searches.** Searches like "septic pumping," "septic tank cleaning," "septic inspection," "drain field repair" or "septic installation." Each of these deserves its own page.
+
+**"Near me" and town searches.** Searches like "septic service near me," "septic company in [town]" or "septic pumping [county]." These are won mostly by your Google Business Profile, your reviews and pages that make your service area clear.
+
+**Real estate and new construction searches.** Searches like "septic inspection for home sale," "perc test," "septic permit [county]" or "new septic system cost." These come from buyers, sellers, agents and builders, and they often turn into bigger jobs.
+
+**Question searches.** Searches like "how often should a septic tank be pumped," "how long does a drain field last" or "can you drive over a septic tank." These are where helpful answers on your site build trust before someone ever needs to call.
+
+The rule is simple: **every group should land on a page that answers it.** Emergency searches need a clear phone number at the top of the page. Service searches need a page for that service. Town searches need clear service area pages. Questions need plain answers. The steps below show how to build each one.
 
 ## Step 1: Build a Page for Every Service
 
@@ -153,6 +172,8 @@ Most septic companies go to the customer. Google's guidelines say service-area b
 
 Pick the primary category that best describes your main business, then add accurate secondary categories for other work you really do. Your website should clearly support every category you choose.
 
+For most septic companies, a septic-focused primary category such as "Septic system service" is the right fit. If you also do grading, excavation or drainage, add secondary categories that match that work, such as "Excavating contractor." Don't add categories for work you don't actually do; it can send the wrong calls and weaken the categories that matter.
+
 ### Fill out services
 
 List each service you offer, using plain language. These should line up with the service pages on your website.
@@ -160,6 +181,10 @@ List each service you offer, using plain language. These should line up with the
 ### Add real photos
 
 Photos of your trucks, your equipment, your crew and your work help a homeowner trust that you are a real, established company.
+
+### Keep it active
+
+Add new photos from real jobs and post short updates every few weeks: a recent install, a seasonal pumping reminder, a drain field repair. An active profile gives homeowners more reasons to trust you and more reasons to call.
 
 ### Keep hours accurate
 
@@ -284,6 +309,10 @@ No. No one can honestly guarantee rankings. What we can do is build a strong fou
 ### Do you only work with septic companies in Georgia?
 
 No. We are Knoxville-based and work with septic companies and other home-service businesses across the Southeast.
+
+## Doing It Yourself vs. Hiring Help
+
+Everything in this playbook can be done in-house if someone on your team has the time. If you are thinking about hiring an SEO provider instead, read [SEO Services for Septic Companies: What You Should Get (and What to Avoid)](/blog/seo-services-for-septic-companies/) first. It covers what a real service should include, the questions to ask and the red flags to watch for.
 
 ## Ready to Build Your Septic Company's Local Presence?
 
